@@ -1,0 +1,2 @@
+# Hack_Knoepfle_Mischung
+Hackathon_zero_one_hack
