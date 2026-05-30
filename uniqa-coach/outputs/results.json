@@ -1,0 +1,314 @@
+{
+  "n": 10000,
+  "seed": 42,
+  "stages": [
+    "step4_price",
+    "step6_health_questions",
+    "step7_final_price",
+    "advisor_exit",
+    "conversion"
+  ],
+  "scope_note": "step5_addons belongs to the hospital/Sonderklasse path and is outside the online-purchasable coaching scope. The in-scope mid-funnel friction is represented as step6_health_questions.",
+  "overall": {
+    "baseline_conversion": 5.742000000000001,
+    "coach_conversion": 13.844,
+    "uplift": 141.1006617903169,
+    "annoyance": 4.122557076678397,
+    "precision": 93.5219943666926,
+    "recall": 87.05744345775585,
+    "baseline_dropoffs": {
+      "step4_price": 68.819,
+      "step6_health_questions": 7.144,
+      "step7_final_price": 18.295,
+      "advisor_exit": 0.0,
+      "conversion": 5.742000000000001
+    },
+    "coach_dropoffs": {
+      "step4_price": 49.409,
+      "step6_health_questions": 9.263,
+      "step7_final_price": 16.858999999999998,
+      "advisor_exit": 10.625,
+      "conversion": 13.844
+    }
+  },
+  "personas": {
+    "Franz": {
+      "baseline": 4.8500000000000005,
+      "coach": 13.4,
+      "uplift": 176.28865979381442,
+      "baseline_stages": {
+        "step4_price": 71.8,
+        "step6_health_questions": 6.52,
+        "step7_final_price": 16.830000000000002,
+        "advisor_exit": 0.0,
+        "conversion": 4.8500000000000005
+      },
+      "coach_stages": {
+        "step4_price": 43.8,
+        "step6_health_questions": 8.04,
+        "step7_final_price": 13.51,
+        "advisor_exit": 21.25,
+        "conversion": 13.4
+      }
+    },
+    "Judith": {
+      "baseline": 8.21,
+      "coach": 17.24,
+      "uplift": 109.98781973203407,
+      "baseline_stages": {
+        "step4_price": 62.870000000000005,
+        "step6_health_questions": 8.24,
+        "step7_final_price": 20.68,
+        "advisor_exit": 0.0,
+        "conversion": 8.21
+      },
+      "coach_stages": {
+        "step4_price": 54.63,
+        "step6_health_questions": 10.23,
+        "step7_final_price": 17.9,
+        "advisor_exit": 0.0,
+        "conversion": 17.24
+      }
+    },
+    "Peter": {
+      "baseline": 4.2700000000000005,
+      "coach": 9.86,
+      "uplift": 130.9133489461358,
+      "baseline_stages": {
+        "step4_price": 70.28999999999999,
+        "step6_health_questions": 7.06,
+        "step7_final_price": 18.38,
+        "advisor_exit": 0.0,
+        "conversion": 4.2700000000000005
+      },
+      "coach_stages": {
+        "step4_price": 55.60000000000001,
+        "step6_health_questions": 10.870000000000001,
+        "step7_final_price": 23.669999999999998,
+        "advisor_exit": 0.0,
+        "conversion": 9.86
+      }
+    }
+  },
+  "strategies": {
+    "price_only": {
+      "conversion": 12.98,
+      "uplift": 126.05363984674327,
+      "annoyance": 4.122557076678397,
+      "precision": 93.5219943666926,
+      "recall": 87.05744345775585,
+      "dropoffs": {
+        "step4_price": 50.077,
+        "step6_health_questions": 9.257,
+        "step7_final_price": 17.171,
+        "advisor_exit": 10.514999999999999,
+        "conversion": 12.98
+      },
+      "personas": {
+        "Franz": {
+          "baseline": 4.8500000000000005,
+          "coach": 10.76,
+          "uplift": 121.85567010309275,
+          "baseline_stages": {
+            "step4_price": 71.8,
+            "step6_health_questions": 6.52,
+            "step7_final_price": 16.830000000000002,
+            "advisor_exit": 0.0,
+            "conversion": 4.8500000000000005
+          },
+          "coach_stages": {
+            "step4_price": 45.629999999999995,
+            "step6_health_questions": 7.8,
+            "step7_final_price": 14.78,
+            "advisor_exit": 21.029999999999998,
+            "conversion": 10.76
+          }
+        },
+        "Judith": {
+          "baseline": 8.21,
+          "coach": 16.06,
+          "uplift": 95.61510353227767,
+          "baseline_stages": {
+            "step4_price": 62.870000000000005,
+            "step6_health_questions": 8.24,
+            "step7_final_price": 20.68,
+            "advisor_exit": 0.0,
+            "conversion": 8.21
+          },
+          "coach_stages": {
+            "step4_price": 55.300000000000004,
+            "step6_health_questions": 10.15,
+            "step7_final_price": 18.490000000000002,
+            "advisor_exit": 0.0,
+            "conversion": 16.06
+          }
+        },
+        "Peter": {
+          "baseline": 4.2700000000000005,
+          "coach": 13.91,
+          "uplift": 225.76112412177986,
+          "baseline_stages": {
+            "step4_price": 70.28999999999999,
+            "step6_health_questions": 7.06,
+            "step7_final_price": 18.38,
+            "advisor_exit": 0.0,
+            "conversion": 4.2700000000000005
+          },
+          "coach_stages": {
+            "step4_price": 53.36,
+            "step6_health_questions": 11.559999999999999,
+            "step7_final_price": 21.17,
+            "advisor_exit": 0.0,
+            "conversion": 13.91
+          }
+        }
+      }
+    },
+    "trust_only": {
+      "conversion": 12.828,
+      "uplift": 123.40647857889233,
+      "annoyance": 4.122557076678397,
+      "precision": 93.5219943666926,
+      "recall": 87.05744345775585,
+      "dropoffs": {
+        "step4_price": 51.757,
+        "step6_health_questions": 8.821000000000002,
+        "step7_final_price": 16.034,
+        "advisor_exit": 10.56,
+        "conversion": 12.828
+      },
+      "personas": {
+        "Franz": {
+          "baseline": 4.8500000000000005,
+          "coach": 10.549999999999999,
+          "uplift": 117.52577319587625,
+          "baseline_stages": {
+            "step4_price": 71.8,
+            "step6_health_questions": 6.52,
+            "step7_final_price": 16.830000000000002,
+            "advisor_exit": 0.0,
+            "conversion": 4.8500000000000005
+          },
+          "coach_stages": {
+            "step4_price": 47.5,
+            "step6_health_questions": 7.2700000000000005,
+            "step7_final_price": 13.56,
+            "advisor_exit": 21.12,
+            "conversion": 10.549999999999999
+          }
+        },
+        "Judith": {
+          "baseline": 8.21,
+          "coach": 16.009999999999998,
+          "uplift": 95.0060901339829,
+          "baseline_stages": {
+            "step4_price": 62.870000000000005,
+            "step6_health_questions": 8.24,
+            "step7_final_price": 20.68,
+            "advisor_exit": 0.0,
+            "conversion": 8.21
+          },
+          "coach_stages": {
+            "step4_price": 56.28999999999999,
+            "step6_health_questions": 10.040000000000001,
+            "step7_final_price": 17.66,
+            "advisor_exit": 0.0,
+            "conversion": 16.009999999999998
+          }
+        },
+        "Peter": {
+          "baseline": 4.2700000000000005,
+          "coach": 13.750000000000002,
+          "uplift": 222.01405152224822,
+          "baseline_stages": {
+            "step4_price": 70.28999999999999,
+            "step6_health_questions": 7.06,
+            "step7_final_price": 18.38,
+            "advisor_exit": 0.0,
+            "conversion": 4.2700000000000005
+          },
+          "coach_stages": {
+            "step4_price": 55.60000000000001,
+            "step6_health_questions": 10.870000000000001,
+            "step7_final_price": 19.78,
+            "advisor_exit": 0.0,
+            "conversion": 13.750000000000002
+          }
+        }
+      }
+    },
+    "persona_aware": {
+      "conversion": 13.844,
+      "uplift": 141.1006617903169,
+      "annoyance": 4.122557076678397,
+      "precision": 93.5219943666926,
+      "recall": 87.05744345775585,
+      "dropoffs": {
+        "step4_price": 49.409,
+        "step6_health_questions": 9.263,
+        "step7_final_price": 16.858999999999998,
+        "advisor_exit": 10.625,
+        "conversion": 13.844
+      },
+      "personas": {
+        "Franz": {
+          "baseline": 4.8500000000000005,
+          "coach": 13.4,
+          "uplift": 176.28865979381442,
+          "baseline_stages": {
+            "step4_price": 71.8,
+            "step6_health_questions": 6.52,
+            "step7_final_price": 16.830000000000002,
+            "advisor_exit": 0.0,
+            "conversion": 4.8500000000000005
+          },
+          "coach_stages": {
+            "step4_price": 43.8,
+            "step6_health_questions": 8.04,
+            "step7_final_price": 13.51,
+            "advisor_exit": 21.25,
+            "conversion": 13.4
+          }
+        },
+        "Judith": {
+          "baseline": 8.21,
+          "coach": 17.24,
+          "uplift": 109.98781973203407,
+          "baseline_stages": {
+            "step4_price": 62.870000000000005,
+            "step6_health_questions": 8.24,
+            "step7_final_price": 20.68,
+            "advisor_exit": 0.0,
+            "conversion": 8.21
+          },
+          "coach_stages": {
+            "step4_price": 54.63,
+            "step6_health_questions": 10.23,
+            "step7_final_price": 17.9,
+            "advisor_exit": 0.0,
+            "conversion": 17.24
+          }
+        },
+        "Peter": {
+          "baseline": 4.2700000000000005,
+          "coach": 9.86,
+          "uplift": 130.9133489461358,
+          "baseline_stages": {
+            "step4_price": 70.28999999999999,
+            "step6_health_questions": 7.06,
+            "step7_final_price": 18.38,
+            "advisor_exit": 0.0,
+            "conversion": 4.2700000000000005
+          },
+          "coach_stages": {
+            "step4_price": 55.60000000000001,
+            "step6_health_questions": 10.870000000000001,
+            "step7_final_price": 23.669999999999998,
+            "advisor_exit": 0.0,
+            "conversion": 9.86
+          }
+        }
+      }
+    }
+  }
+}
